@@ -4,120 +4,293 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="UooJWKkuRJHuPa1mJUcONFUSPnlSgF05QnIDAmUo1EI" />
-  <title>Torrietty Studio — Independent Mobile Game &amp; App Studio</title>
+  <title>TORRIETTY STUDIO // J.A.R.V.I.S. Command Center</title>
   <meta
     name="description"
-    content="Torrietty Studio creates fun, free-to-play mobile games and practical educational apps for Android—built with smooth gameplay, clean design, and player privacy in mind."
+    content="Torrietty Studio — Independent Mobile Game & App Studio. Home of CSE Reviewer 2027 and upcoming Android & PC games."
   />
-  <meta property="og:title" content="Torrietty Studio — Independent Mobile Game &amp; App Studio" />
+  <meta property="og:title" content="Torrietty Studio — Independent Mobile Game & App Studio" />
   <meta property="og:description" content="Home of CSE Reviewer 2027 and upcoming Android mobile games by Torrietty Studio." />
   <meta property="og:image" content="https://torriettystudio.github.io/cse-banner.png" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="cse-icon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=jarvis1" />
 </head>
 <body>
-  <header class="navbar">
-    <div class="nav-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-badge" aria-hidden="true">
+  <!-- TOP HUD COMMAND BAR -->
+  <header class="hud-topbar">
+    <div class="hud-topbar-inner">
+      <a class="hud-brand" href="index.html">
+        <span class="brand-arc" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M5 7h14M12 7v11" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
-            <circle cx="17.5" cy="16.5" r="2.2" fill="#fbbf24" />
+            <circle cx="12" cy="12" r="8" stroke="#00e5ff" stroke-width="1.6" stroke-dasharray="4 3" />
+            <path d="M8 9h8M12 9v7" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
           </svg>
         </span>
-        <span>TORRIETTY STUDIO</span>
+        <div>
+          <div class="brand-title">TORRIETTY STUDIO</div>
+          <div class="brand-sub">COMMAND CENTER // OS v2.7</div>
+        </div>
       </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html" class="active">Home</a>
-        <a href="#apps">Apps &amp; Games</a>
-        <a href="#what-we-make">What We Make</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="#contact" class="nav-cta">Support</a>
+
+      <nav class="hud-nav" aria-label="Main HUD Navigation">
+        <a href="#command-center" class="active">Command</a>
+        <a href="#cse-module">CSE 2027</a>
+        <a href="#pipeline">Games</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="#comms">Comms</a>
       </nav>
+
+      <div class="hud-status-cluster">
+        <span class="sys-status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          ALL SYSTEMS OPERATIONAL
+        </span>
+        <span class="hud-clock" id="hud-clock">00:00:00</span>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero">
+    <!-- 3-COLUMN J.A.R.V.I.S. COMMAND DECK -->
+    <section class="command-deck" id="command-center">
       <div class="container">
-        <div class="eyebrow">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          Independent Mobile Game &amp; App Studio
-        </div>
-        <h1 class="hero-title">TORRIETTY STUDIO</h1>
-        <p class="hero-desc">
-          We craft tactile, free-to-play mobile games and offline-first educational apps for Android—engineered with smooth gameplay, clean 3D interfaces, and player privacy at the core.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#apps">Explore CSE Reviewer 2027</a>
-          <a class="btn btn-gold" href="https://groups.google.com/g/cse-reviewer-2027-testers" target="_blank" rel="noopener noreferrer">
-            Join Early Testers
-          </a>
-          <a class="btn btn-secondary" href="privacy-policy.html">Privacy Policy</a>
-        </div>
+        <div class="deck-grid">
+          <!-- LEFT HUD COLUMN: TELEMETRY & PLATFORMS -->
+          <div class="deck-col">
+            <div class="hud-panel">
+              <div class="panel-head">
+                <h2 class="panel-title">Studio Diagnostics</h2>
+                <span class="panel-tag green">NOMINAL</span>
+              </div>
+              <div class="telemetry-top">
+                <div class="stat-list">
+                  <div class="stat-row"><span>Engine Mode</span><strong>OFFLINE-1ST</strong></div>
+                  <div class="stat-row"><span>CSE Q&amp;A Target</span><strong>5,000+</strong></div>
+                  <div class="stat-row"><span>Mini-Games</span><strong>7 MODES</strong></div>
+                  <div class="stat-row"><span>Privacy Score</span><strong>100%</strong></div>
+                </div>
+                <div class="mini-ring" aria-label="Studio readiness 96%">
+                  <div class="mini-ring-inner">
+                    <span class="mini-ring-val">96%</span>
+                    <span class="mini-ring-lbl">READY</span>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-        <div class="metrics-grid">
-          <div class="metric-card">
-            <div class="metric-value accent">100%</div>
-            <div class="metric-label">Offline-First Ready</div>
+            <div class="hud-panel">
+              <div class="panel-head">
+                <h2 class="panel-title">Connected Networks</h2>
+                <span class="panel-tag">5 NODES</span>
+              </div>
+              <ul class="node-list">
+                <li class="node-item">
+                  <span>Google Play Console</span>
+                  <span class="node-state">VERIFIED</span>
+                </li>
+                <li class="node-item">
+                  <span>Google Search Console</span>
+                  <span class="node-state">LINKED</span>
+                </li>
+                <li class="node-item">
+                  <span>Huawei AppGallery</span>
+                  <span class="node-state cyan">READY</span>
+                </li>
+                <li class="node-item">
+                  <span>itch.io (PC / Web)</span>
+                  <span class="node-state cyan">STANDBY</span>
+                </li>
+                <li class="node-item">
+                  <span>AdMob app-ads.txt</span>
+                  <span class="node-state gold">ARMED</span>
+                </li>
+              </ul>
+            </div>
           </div>
-          <div class="metric-card">
-            <div class="metric-value gold">5,000+</div>
-            <div class="metric-label">Target CSE Q&amp;A Bank</div>
+
+          <!-- CENTER HOLOGRAPHIC ARC REACTOR CORE -->
+          <div class="hud-panel core-panel">
+            <div class="core-header-line">
+              <span>MARK 27 // STUDIO CORE</span>
+              <span>PH-MANILA NODE</span>
+            </div>
+
+            <div class="jarvis-orb-stage" aria-hidden="true">
+              <svg class="jarvis-svg" viewBox="0 0 300 300">
+                <defs>
+                  <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.55" />
+                    <stop offset="55%" stop-color="#0077ff" stop-opacity="0.18" />
+                    <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <circle cx="150" cy="150" r="136" fill="url(#coreGlow)" />
+
+                <!-- Outer segmented ring -->
+                <g class="spin-cw">
+                  <circle cx="150" cy="150" r="134" fill="none" stroke="rgba(0,229,255,0.45)" stroke-width="2" stroke-dasharray="28 10 8 10" />
+                  <circle cx="150" cy="150" r="124" fill="none" stroke="rgba(0,229,255,0.22)" stroke-width="6" stroke-dasharray="4 8" />
+                </g>
+
+                <!-- Mid counter-rotating gold & cyan arc ring -->
+                <g class="spin-ccw">
+                  <circle cx="150" cy="150" r="108" fill="none" stroke="#00e5ff" stroke-width="3" stroke-dasharray="60 22 18 22" />
+                  <circle cx="150" cy="150" r="98" fill="none" stroke="#ffb703" stroke-width="2" stroke-dasharray="20 45" />
+                </g>
+
+                <!-- Inner fast tech ring -->
+                <g class="spin-fast">
+                  <circle cx="150" cy="150" r="84" fill="none" stroke="rgba(0,229,255,0.75)" stroke-width="2" stroke-dasharray="10 6 2 6" />
+                </g>
+
+                <!-- Static core frame -->
+                <circle cx="150" cy="150" r="74" fill="rgba(2,12,28,0.82)" stroke="#00e5ff" stroke-width="1.5" />
+              </svg>
+
+              <div class="orb-core-text">
+                <span class="orb-kicker">INDIE STUDIO</span>
+                <h1 class="orb-name">TORRIETTY<br />STUDIO</h1>
+                <span class="orb-ver">CORE v2.7</span>
+              </div>
+            </div>
+
+            <p class="core-tagline">
+              Engineering tactile 3D mobile games and offline-first educational apps for Android—built for speed, clean design, and player privacy.
+            </p>
+
+            <!-- Live HUD Waveform -->
+            <div class="waveform" aria-hidden="true">
+              <span class="wave-bar" style="animation-delay:0.05s"></span>
+              <span class="wave-bar" style="animation-delay:0.15s"></span>
+              <span class="wave-bar" style="animation-delay:0.25s"></span>
+              <span class="wave-bar" style="animation-delay:0.35s"></span>
+              <span class="wave-bar" style="animation-delay:0.45s"></span>
+              <span class="wave-bar" style="animation-delay:0.55s"></span>
+              <span class="wave-bar" style="animation-delay:0.65s"></span>
+              <span class="wave-bar" style="animation-delay:0.75s"></span>
+              <span class="wave-bar" style="animation-delay:0.85s"></span>
+              <span class="wave-bar" style="animation-delay:0.4s"></span>
+              <span class="wave-bar" style="animation-delay:0.2s"></span>
+              <span class="wave-bar" style="animation-delay:0.6s"></span>
+              <span class="wave-bar" style="animation-delay:0.1s"></span>
+              <span class="wave-bar" style="animation-delay:0.5s"></span>
+              <span class="wave-bar" style="animation-delay:0.3s"></span>
+            </div>
+
+            <div class="core-actions">
+              <a class="hud-btn hud-btn-primary" href="#cse-module">Launch CSE Showcase</a>
+              <a class="hud-btn hud-btn-gold" href="https://groups.google.com/g/cse-reviewer-2027-testers" target="_blank" rel="noopener noreferrer">
+                Join Closed Testing
+              </a>
+              <a class="hud-btn hud-btn-ghost" href="privacy-policy.html">Privacy Protocol</a>
+            </div>
           </div>
-          <div class="metric-card">
-            <div class="metric-value green">7 Modes</div>
-            <div class="metric-label">Brain Blitz Mini-Games</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">Android</div>
-            <div class="metric-label">Play Store &amp; AppGallery</div>
+
+          <!-- RIGHT HUD COLUMN: ACTIVE MISSIONS & QUICK ACTIONS -->
+          <div class="deck-col">
+            <div class="hud-panel">
+              <div class="panel-head">
+                <h2 class="panel-title">Active Missions</h2>
+                <span class="panel-tag gold">4 ACTIVE</span>
+              </div>
+              <div class="progress-list">
+                <div>
+                  <div class="prog-item-top">
+                    <span>CSE Reviewer 2027 v1.0</span>
+                    <span>100%</span>
+                  </div>
+                  <div class="prog-track"><div class="prog-fill green" style="width:100%"></div></div>
+                </div>
+                <div>
+                  <div class="prog-item-top">
+                    <span>Closed Testing Rollout</span>
+                    <span>IN REVIEW</span>
+                  </div>
+                  <div class="prog-track"><div class="prog-fill" style="width:82%"></div></div>
+                </div>
+                <div>
+                  <div class="prog-item-top">
+                    <span>5,000 Q&amp;A Expansion</span>
+                    <span>PHASE 2</span>
+                  </div>
+                  <div class="prog-track"><div class="prog-fill gold" style="width:45%"></div></div>
+                </div>
+                <div>
+                  <div class="prog-item-top">
+                    <span>Unity 3D Card Battler</span>
+                    <span>DEV BUILD</span>
+                  </div>
+                  <div class="prog-track"><div class="prog-fill" style="width:38%"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hud-panel">
+              <div class="panel-head">
+                <h2 class="panel-title">Quick Commands</h2>
+                <span class="panel-tag">EXEC</span>
+              </div>
+              <div class="quick-actions">
+                <a class="quick-action-btn" href="#screenshot-gallery">
+                  <span>OPEN APP HOLOGRAMS</span>
+                  <span>&rarr;</span>
+                </a>
+                <a class="quick-action-btn" href="https://groups.google.com/g/cse-reviewer-2027-testers" target="_blank" rel="noopener noreferrer">
+                  <span>ENROLL AS TESTER</span>
+                  <span>&rarr;</span>
+                </a>
+                <a class="quick-action-btn" href="privacy-policy.html">
+                  <span>READ PRIVACY POLICY</span>
+                  <span>&rarr;</span>
+                </a>
+                <a class="quick-action-btn" href="mailto:anthonybobos25@gmail.com?subject=Torrietty%20Studio%20Support">
+                  <span>TRANSMIT SUPPORT EMAIL</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Featured Apps & Games -->
-    <section id="apps">
+    <!-- FEATURED DEPLOYMENT: CSE REVIEWER 2027 -->
+    <section id="cse-module">
       <div class="container">
-        <div class="section-header">
-          <div class="eyebrow">Featured Release &amp; Pipeline</div>
-          <h2 class="section-title">Apps &amp; Games</h2>
-          <p class="section-subtitle">
-            Built for Filipino learners and everyday mobile gamers—lightweight, responsive, and designed to work smoothly anytime, anywhere.
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">MODULE 01 // FEATURED DEPLOYMENT</div>
+            <h2 class="section-title">CSE REVIEWER 2027</h2>
+          </div>
+          <p class="section-desc">
+            Gamified 3D Civil Service Exam reviewer built for Filipino examinees—100% offline, fast, and designed for daily mastery.
           </p>
         </div>
 
-        <!-- Featured App Showcase: CSE Reviewer 2027 -->
-        <article class="app-showcase">
-          <div class="app-banner-wrap">
+        <article class="hud-panel cse-showcase">
+          <div class="cse-banner-box">
             <img
-              class="app-banner"
               src="cse-banner.png"
               alt="CSE Reviewer 2027 — Offline Mock Exams, 260+ Q&A, and Brain Games"
             />
-            <span class="app-banner-badge">
+            <span class="cse-banner-overlay">
               <span class="pulse-dot" aria-hidden="true"></span>
-              Early Access Testing
+              EARLY ACCESS TESTING
             </span>
           </div>
-          <div class="app-showcase-body">
-            <div class="app-showcase-header">
-              <div class="app-showcase-top">
-                <img
-                  class="app-icon-img"
-                  src="cse-icon.png"
-                  alt="CSE Reviewer 2027 App Icon"
-                />
-                <div class="app-showcase-title-wrap">
+
+          <div class="cse-body">
+            <div class="cse-top-row">
+              <div class="cse-identity">
+                <img class="cse-icon" src="cse-icon.png" alt="CSE Reviewer 2027 App Icon" />
+                <div>
                   <h3>CSE Reviewer 2027</h3>
-                  <p class="app-showcase-meta">3D Gamified Civil Service Exam Reviewer &bull; Android</p>
+                  <p>3D Gamified Civil Service Exam Reviewer &bull; Android</p>
                 </div>
               </div>
               <a
-                class="btn btn-primary"
+                class="hud-btn hud-btn-gold"
                 href="https://groups.google.com/g/cse-reviewer-2027-testers"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -126,213 +299,180 @@
               </a>
             </div>
 
-            <p class="app-showcase-desc">
-              An independent, gamified 3D Civil Service Exam reviewer for Android featuring offline practice drills, timed Professional &amp; Sub-Professional mock exams, quick cheat sheets, smart readiness analytics, study streaks, and 7 Play &amp; Learn brain mini-games.
+            <p class="cse-desc">
+              Prepare smarter with timed Professional &amp; Sub-Professional mock exams, instant answer explanations, 7 Play &amp; Learn brain mini-games, offline quick cheat sheets, readiness ring analytics, and daily study streak reminders—all running 100% locally on your Android device.
             </p>
 
-            <div class="feature-pills">
-              <div class="feature-pill">
-                <strong>Timed Mock Exams</strong>
-                Prof &amp; Sub-Prof formats with full explanations
+            <div class="spec-grid">
+              <div class="spec-chip">
+                <strong>TIMED MOCK EXAMS</strong>
+                <span>Prof &amp; Sub-Prof realistic pacing</span>
               </div>
-              <div class="feature-pill">
-                <strong>7 Brain Mini-Games</strong>
-                Number Series, Mental Math, Analogy &amp; more
+              <div class="spec-chip">
+                <strong>7 BRAIN MINI-GAMES</strong>
+                <span>Series, Math, Analogy &amp; Grammar</span>
               </div>
-              <div class="feature-pill">
-                <strong>Smart Analytics</strong>
-                Readiness ring, weak-area focus &amp; exam countdown
+              <div class="spec-chip">
+                <strong>SMART ANALYTICS</strong>
+                <span>Readiness score &amp; weak-area tracker</span>
               </div>
-              <div class="feature-pill">
-                <strong>Zero Login Needed</strong>
-                100% offline local storage &amp; Dark Mode
+              <div class="spec-chip">
+                <strong>100% OFFLINE</strong>
+                <span>Zero login, local data, Dark Mode</span>
               </div>
             </div>
 
-            <div class="tag-row">
-              <span class="tag tag-gold">Education</span>
-              <span class="tag tag-green">100% Offline-Ready</span>
-              <span class="tag tag-blue">Google Play</span>
-              <span class="tag tag-blue">Huawei AppGallery</span>
-              <span class="tag tag-purple">Expanding to 5,000+ Q&amp;A</span>
-            </div>
-
-            <div class="gallery-header">
-              <p class="gallery-label">App Preview Screenshots</p>
-              <span class="gallery-hint">Click any screenshot to zoom</span>
+            <div class="gallery-bar">
+              <h4>// LIVE INTERFACE HOLOGRAMS (5 SCREENS)</h4>
+              <span>Click any screen to open HUD zoom viewer</span>
             </div>
 
             <div class="screenshot-strip" id="screenshot-gallery">
-              <figure class="phone-shot" data-index="0" data-src="cse-01-home.png" data-caption="Home Screen — Exam Readiness Ring & Countdown">
-                <img src="cse-01-home.png" alt="CSE Reviewer 2027 Home Screen and Exam Readiness" loading="lazy" />
-                <figcaption>Home &amp; Readiness</figcaption>
+              <figure class="phone-shot" data-index="0" data-src="cse-01-home.png" data-caption="01 // HOME SCREEN — EXAM READINESS RING & COUNTDOWN">
+                <img src="cse-01-home.png" alt="CSE Reviewer 2027 Home Screen" loading="lazy" />
+                <figcaption>01 Home HUD</figcaption>
               </figure>
-              <figure class="phone-shot" data-index="1" data-src="cse-02-quiz.png" data-caption="3D Practice Quiz — Instant Explanations & Tactile Choices">
-                <img src="cse-02-quiz.png" alt="CSE Reviewer 2027 3D Practice Quiz Screen" loading="lazy" />
-                <figcaption>3D Practice Quiz</figcaption>
+              <figure class="phone-shot" data-index="1" data-src="cse-02-quiz.png" data-caption="02 // 3D PRACTICE QUIZ — TACTILE ANSWERS & EXPLANATIONS">
+                <img src="cse-02-quiz.png" alt="CSE Reviewer 2027 Quiz Screen" loading="lazy" />
+                <figcaption>02 3D Quiz</figcaption>
               </figure>
-              <figure class="phone-shot" data-index="2" data-src="cse-03-games.png" data-caption="CSE Brain Blitz — 7 Play & Learn Mini-Games">
-                <img src="cse-03-games.png" alt="CSE Reviewer 2027 Brain Blitz Mini-Games" loading="lazy" />
-                <figcaption>7 Brain Mini-Games</figcaption>
+              <figure class="phone-shot" data-index="2" data-src="cse-03-games.png" data-caption="03 // CSE BRAIN BLITZ — 7 PLAY & LEARN MINI-GAMES">
+                <img src="cse-03-games.png" alt="CSE Reviewer 2027 Mini-Games" loading="lazy" />
+                <figcaption>03 Mini-Games</figcaption>
               </figure>
-              <figure class="phone-shot" data-index="3" data-src="cse-04-analytics.png" data-caption="Smart Analytics — Category Mastery & Weak Area Focus">
-                <img src="cse-04-analytics.png" alt="CSE Reviewer 2027 Smart Analytics Dashboard" loading="lazy" />
-                <figcaption>Smart Analytics</figcaption>
+              <figure class="phone-shot" data-index="3" data-src="cse-04-analytics.png" data-caption="04 // SMART ANALYTICS — CATEGORY MASTERY & FOCUS AREAS">
+                <img src="cse-04-analytics.png" alt="CSE Reviewer 2027 Analytics" loading="lazy" />
+                <figcaption>04 Analytics</figcaption>
               </figure>
-              <figure class="phone-shot" data-index="4" data-src="cse-05-cheatsheets.png" data-caption="Quick Cheat Sheets — High-Yield Offline Study Guides">
-                <img src="cse-05-cheatsheets.png" alt="CSE Reviewer 2027 Offline Quick Cheat Sheets" loading="lazy" />
-                <figcaption>Offline Cheat Sheets</figcaption>
+              <figure class="phone-shot" data-index="4" data-src="cse-05-cheatsheets.png" data-caption="05 // QUICK CHEAT SHEETS — HIGH-YIELD OFFLINE GUIDES">
+                <img src="cse-05-cheatsheets.png" alt="CSE Reviewer 2027 Cheat Sheets" loading="lazy" />
+                <figcaption>05 Cheat Sheets</figcaption>
               </figure>
             </div>
           </div>
         </article>
-
-        <!-- Upcoming Games Roadmap -->
-        <div class="grid-2">
-          <article class="card">
-            <div class="card-icon purple" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <rect x="4" y="3" width="11" height="15" rx="2" stroke="currentColor" stroke-width="2" />
-                <path d="M9 21h9a2 2 0 002-2V8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-              </svg>
-            </div>
-            <h3>Upcoming Strategy &amp; Card Battler</h3>
-            <p>
-              An original tactical, turn-based 3D card battler built in Unity—designed for quick, high-strategy matches on Android and PC/Web.
-            </p>
-            <div class="tag-row">
-              <span class="tag tag-purple">In Development</span>
-              <span class="tag">Unity 3D</span>
-              <span class="tag">Android &amp; PC</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <rect x="3" y="6" width="18" height="12" rx="4" stroke="currentColor" stroke-width="2" />
-                <path d="M8 12h4M10 10v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-                <circle cx="16.5" cy="11" r="1" fill="currentColor" />
-                <circle cx="15" cy="13.5" r="1" fill="currentColor" />
-              </svg>
-            </div>
-            <h3>Upcoming Casual &amp; Puzzle Titles</h3>
-            <p>
-              Lightweight, pick-up-and-play casual and brain puzzle games coming soon to Google Play Store, Huawei AppGallery, and itch.io.
-            </p>
-            <div class="tag-row">
-              <span class="tag tag-blue">Planned</span>
-              <span class="tag">Google Play</span>
-              <span class="tag">Huawei AppGallery</span>
-              <span class="tag">itch.io</span>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
-    <!-- What We Make -->
-    <section id="what-we-make">
+    <!-- GAMES & STUDIO PIPELINE -->
+    <section id="pipeline">
       <div class="container">
-        <div class="section-header">
-          <div class="eyebrow">Studio Pillars</div>
-          <h2 class="section-title">What We Make</h2>
-          <p class="section-subtitle">
-            Every release is engineered around crisp controls, clean design, offline reliability, and respectful monetization.
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">MODULE 02 // R&amp;D PIPELINE</div>
+            <h2 class="section-title">GAMES &amp; STUDIO PILLARS</h2>
+          </div>
+          <p class="section-desc">
+            Expanding beyond study tools into original tactical card battlers and pick-up-and-play mobile games.
           </p>
         </div>
 
         <div class="grid-3">
-          <div class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                <path d="M12 2l3 6 6 .9-4.5 4.3 1.1 6.2L12 16.5 6.4 19.4l1.1-6.2L3 8.9 9 8l3-6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-              </svg>
+          <article class="hud-panel">
+            <div class="panel-head">
+              <h3 class="panel-title">Card Battler 3D</h3>
+              <span class="panel-tag gold">IN DEV</span>
             </div>
-            <h3>Casual &amp; Puzzle Games</h3>
-            <p>
-              Quick, relaxing, and challenging games designed for everyday play sessions on mobile.
+            <p class="card-copy">
+              An original tactical, turn-based 3D strategy card game forged in Unity—designed for sharp mobile battles and desktop play.
             </p>
-          </div>
+            <div class="tag-row">
+              <span class="hud-chip">Unity 3D</span>
+              <span class="hud-chip gold">Strategy</span>
+              <span class="hud-chip">Android / PC</span>
+            </div>
+          </article>
 
-          <div class="card">
-            <div class="card-icon gold" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                <rect x="4" y="3" width="11" height="15" rx="2" stroke="currentColor" stroke-width="2" />
-                <path d="M9 21h9a2 2 0 002-2V8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-              </svg>
+          <article class="hud-panel">
+            <div class="panel-head">
+              <h3 class="panel-title">Casual &amp; Puzzles</h3>
+              <span class="panel-tag">PLANNED</span>
             </div>
-            <h3>Strategy &amp; Card Battlers</h3>
-            <p>
-              Tactical, turn-based gameplay systems engineered specifically for mobile players.
+            <p class="card-copy">
+              Fast, relaxing, and addictive brain puzzle games engineered for smooth performance on every Android device.
             </p>
-          </div>
+            <div class="tag-row">
+              <span class="hud-chip">Google Play</span>
+              <span class="hud-chip">AppGallery</span>
+              <span class="hud-chip">itch.io</span>
+            </div>
+          </article>
 
-          <div class="card">
-            <div class="card-icon green" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                <path d="M4 19.5A2.5 2.5 0 016.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-              </svg>
+          <article class="hud-panel">
+            <div class="panel-head">
+              <h3 class="panel-title">Gamified Study Apps</h3>
+              <span class="panel-tag green">LIVE TRACK</span>
             </div>
-            <h3>Gamified Study Apps</h3>
-            <p>
-              Interactive, offline-capable educational reviewers that turn exam prep into a rewarding daily habit.
+            <p class="card-copy">
+              High-retention educational reviewers with 3D tactile UI, offline reliability, and zero forced logins for Filipino students.
             </p>
-          </div>
+            <div class="tag-row">
+              <span class="hud-chip green">Offline-First</span>
+              <span class="hud-chip">CSE 2027</span>
+              <span class="hud-chip gold">5,000+ Q&amp;A</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Privacy Policy Callout -->
+    <!-- PRIVACY PROTOCOL BANNER -->
     <section id="privacy-policy">
       <div class="container">
-        <div class="callout">
-          <div class="callout-body">
-            <div class="eyebrow">Player Trust &amp; Store Compliance</div>
-            <h3>Transparent Privacy Policy</h3>
+        <div class="hud-panel protocol-banner">
+          <div>
+            <div class="section-kicker">SECURITY &amp; COMPLIANCE PROTOCOL</div>
+            <h3>TRANSPARENT PRIVACY POLICY</h3>
             <p>
-              We do not sell your personal data. Read our complete Privacy Policy covering offline local storage, Google Play Services, Google AdMob, Huawei Ads Kit, children’s privacy, and your data rights.
+              We never sell your personal data. Review our full store-compliant Privacy Policy covering local offline storage, Google Play Services, Google AdMob, Huawei Ads Kit, children’s privacy, and Philippine Data Privacy Act (RA 10173) rights.
             </p>
           </div>
-          <a class="btn btn-primary" href="privacy-policy.html">View Privacy Policy &rarr;</a>
+          <a class="hud-btn hud-btn-primary" href="privacy-policy.html">Open Privacy Policy &rarr;</a>
         </div>
       </div>
     </section>
 
-    <!-- Support & Contact -->
-    <section id="contact">
+    <!-- COMMS & SUPPORT TERMINAL -->
+    <section id="comms">
       <div class="container">
-        <div class="section-header">
-          <div class="eyebrow">Get In Touch</div>
-          <h2 class="section-title">Support &amp; Contact</h2>
-          <p class="section-subtitle">
-            Need help with one of our apps or games, found a bug, or have a privacy/data request? Contact us anytime.
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">MODULE 03 // DIRECT CHANNEL</div>
+            <h2 class="section-title">SUPPORT &amp; COMMS</h2>
+          </div>
+          <p class="section-desc">
+            Found a bug, want to suggest a feature, or need help with a data request? Transmit directly to our studio desk.
           </p>
         </div>
 
-        <div class="contact-grid">
-          <div class="card">
-            <h3>Developer Information</h3>
+        <div class="grid-2">
+          <div class="hud-panel">
+            <div class="panel-head">
+              <h3 class="panel-title">Developer Uplink</h3>
+              <span class="panel-tag green">ONLINE</span>
+            </div>
             <ul class="info-list">
-              <li><strong>Developer / Studio:</strong> Torrietty Studio</li>
-              <li><strong>Email:</strong> <a href="mailto:anthonybobos25@gmail.com">anthonybobos25@gmail.com</a></li>
-              <li><strong>Response Time:</strong> Usually within 24&ndash;48 hours</li>
+              <li><strong>STUDIO:</strong> Torrietty Studio</li>
+              <li><strong>EMAIL:</strong> <a href="mailto:anthonybobos25@gmail.com">anthonybobos25@gmail.com</a></li>
+              <li><strong>RESPONSE SLA:</strong> Within 24&ndash;48 hours</li>
             </ul>
-            <a class="btn btn-primary" href="mailto:anthonybobos25@gmail.com?subject=Torrietty%20Studio%20Support">
-              Email Support
+            <a class="hud-btn hud-btn-primary" href="mailto:anthonybobos25@gmail.com?subject=Torrietty%20Studio%20Support">
+              Transmit Email Support &rarr;
             </a>
           </div>
 
-          <div class="card">
-            <h3>Reporting a Bug?</h3>
-            <p>
-              To help us fix issues faster, please include the following details in your email:
+          <div class="hud-panel">
+            <div class="panel-head">
+              <h3 class="panel-title">Bug Report Telemetry</h3>
+              <span class="panel-tag gold">DIAGNOSTICS</span>
+            </div>
+            <p class="card-copy">
+              Include these 3 parameters when reporting a bug so we can patch it fast:
             </p>
             <ul class="info-list">
-              <li>&bull; <strong>App or Game Name</strong> (e.g., CSE Reviewer 2027)</li>
-              <li>&bull; <strong>Phone Model &amp; Android Version</strong></li>
-              <li>&bull; <strong>Short Description</strong> of what happened</li>
+              <li><strong>01 // APP OR GAME:</strong> e.g., CSE Reviewer 2027</li>
+              <li><strong>02 // HARDWARE:</strong> Phone Model &amp; Android Version</li>
+              <li><strong>03 // DETAILS:</strong> Short description of the issue</li>
             </ul>
           </div>
         </div>
@@ -340,14 +480,14 @@
     </section>
   </main>
 
-  <!-- Screenshot Lightbox Modal -->
+  <!-- HOLOGRAPHIC LIGHTBOX MODAL -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
     <div class="lightbox-inner">
       <img class="lightbox-img" id="lightbox-img" src="" alt="" />
       <div class="lightbox-caption" id="lightbox-caption"></div>
       <div class="lightbox-controls">
         <button class="lightbox-btn" id="lb-prev" type="button">&larr; Prev</button>
-        <button class="lightbox-btn" id="lb-close" type="button">Close</button>
+        <button class="lightbox-btn" id="lb-close" type="button">Close [ESC]</button>
         <button class="lightbox-btn" id="lb-next" type="button">Next &rarr;</button>
       </div>
     </div>
@@ -355,18 +495,35 @@
 
   <footer>
     <div class="footer-inner">
-      <span>&copy; 2026 Torrietty Studio. All rights reserved.</span>
+      <span>&copy; 2026 TORRIETTY STUDIO. ALL RIGHTS RESERVED.</span>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="app-ads.txt">app-ads.txt</a>
-        <a href="mailto:anthonybobos25@gmail.com">Contact</a>
+        <a href="index.html">COMMAND</a>
+        <a href="privacy-policy.html">PRIVACY POLICY</a>
+        <a href="app-ads.txt">APP-ADS.TXT</a>
+        <a href="mailto:anthonybobos25@gmail.com">CONTACT</a>
       </div>
     </div>
   </footer>
 
   <script>
     (function () {
+      // Live HUD Clock
+      const clockEl = document.getElementById('hud-clock');
+      function updateClock() {
+        const now = new Date();
+        if (clockEl) {
+          clockEl.textContent = now.toLocaleTimeString('en-US', {
+            hour12: true,
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit'
+          });
+        }
+      }
+      updateClock();
+      setInterval(updateClock, 1000);
+
+      // Holographic Screenshot Lightbox
       const shots = Array.from(document.querySelectorAll('#screenshot-gallery .phone-shot'));
       const lightbox = document.getElementById('lightbox');
       const lbImg = document.getElementById('lightbox-img');
