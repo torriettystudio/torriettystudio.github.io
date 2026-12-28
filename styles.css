@@ -21,7 +21,7 @@
   --border-bright: rgba(0, 229, 255, 0.62);
   --glow: 0 0 22px rgba(0, 229, 255, 0.28);
   --glow-strong: 0 0 36px rgba(0, 229, 255, 0.48);
-  --max-width: 1240px;
+  --max-width: 1860px;
 }
 
 *,
@@ -101,7 +101,7 @@ a:hover {
 .hud-topbar-inner {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0.7rem 1.2rem;
+  padding: 0.7rem 1.75rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -230,7 +230,7 @@ a:hover {
 .container {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 1.2rem;
+  padding: 0 1.75rem;
 }
 
 section {
@@ -324,8 +324,8 @@ section {
 
 .deck-grid {
   display: grid;
-  grid-template-columns: 290px minmax(0, 1fr) 300px;
-  gap: 1.1rem;
+  grid-template-columns: minmax(300px, 370px) minmax(0, 1.35fr) minmax(310px, 380px);
+  gap: 1.25rem;
   align-items: stretch;
 }
 
@@ -472,9 +472,9 @@ section {
 
 .jarvis-orb-stage {
   position: relative;
-  width: 248px;
-  height: 248px;
-  margin: 0.45rem auto 0.85rem;
+  width: 280px;
+  height: 280px;
+  margin: 0.45rem auto 0.9rem;
   display: grid;
   place-items: center;
 }
@@ -775,16 +775,16 @@ section {
   position: relative;
   width: 100%;
   aspect-ratio: 1024 / 500;
-  max-height: 360px;
+  max-height: 520px;
   overflow: hidden;
   border-bottom: 1px solid var(--border-bright);
-  background: #04122a;
+  background: radial-gradient(circle at center, #0c2b5e, #04122a);
 }
 
 .cse-banner-box img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 
