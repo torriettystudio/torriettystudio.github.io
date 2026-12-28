@@ -1,0 +1,10 @@
+# Torrietty Studio — Authorized Digital Sellers (app-ads.txt)
+#
+# HOW TO ACTIVATE:
+# 1. Google AdMob:
+#    Go to AdMob Console -> Apps -> View all apps -> app-ads.txt tab,
+#    copy your exact snippet, and paste it below (replace pub-XXXXXXXXXXXXXXXX):
+#    google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# 2. Huawei Ads Kit (if required by Huawei Ads Publisher Console):
+#    Paste your authorized Huawei Ads entry on a new line below.
